@@ -1,0 +1,69 @@
+ @import "tailwindcss";
+
+
+/* let cardElement = document.querySelector(".cards");
+let CountElement = document.querySelector(".addcount");
+let searchElement = document.querySelector(".search");
+
+let products =[
+    {id: 1,img: "https://thecanestory.com/uploads/category_img/image_141543506641960.jpg",name:"Ladu",price: 100},
+    {id: 2,img: "https://thecanestory.com/uploads/category_img/image_141607481478935.jpg",name:"Chikki",price: 150},
+    {id: 3,img: "https://thecanestory.com/uploads/category_img/image_60517430618759.jpg",name:"Candy",price: 150},
+    {id: 4,img: "https://thecanestory.com/uploads/category_img/image_37432924192419.jpg",name:"Biscut",price: 200},
+    {id: 5,img: "https://thecanestory.com/uploads/category_img/image_79527015103350.jpg",name:"Cube",price: 250},
+    {id: 6,img: "https://thecanestory.com/uploads/category_img/image_46122488314658.jpg",name:"Chunks",price: 250},
+    {id: 7,img: "https://thecanestory.com/uploads/category_img/image_49483179161189.jpg",name:"Tea Cube",price: 500},
+    {id: 8,img: "https://thecanestory.com/uploads/category_img/image_131911671015007.jpg",name:"Powder",price: 150},
+    {id: 9,img: "https://thecanestory.com/uploads/category_img/image_50750820301584.jpg",name:"Powder",price: 300},
+    {id: 10,img: "https://thecanestory.in/uploads/product_multiple_img/image_92956108149471.png",name: "Black Tea",price: 350},
+];
+
+
+function productfunction(productsArray){
+cardElement.innerHTML = "";
+productsArray.forEach((element)=> {
+    cardElement.innerHTML+=`
+    <div class="p-4 px-40  rounded-xl shadow-2xl">
+    <img class="border-2 h-100 w-100 rounded cursor-pointer hover:scale-105 transition" src="${element.img}" alt="">
+    <p class="text-red-400 text-3xl px-40 pt-2">${element.name}</p>
+    <p class="text-red-600 text-2xl px-40 font-bold mt-1">${element.price}</p>
+    <button class="add bg-red-200 cursor-pointer px-40 m-2 rounded-2xl mt-4">Add To Card</button>
+    </div>`
+});
+}
+
+productfunction(products);
+searchElement.addEventListener("input",()=>{
+    let text = searchElement.value.toLowerCase();
+    let find = products.filter((element)=>{
+        element.name.includes(text)
+    
+    })
+    productfunction(find)
+})
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    let cartCount = 0;
+    document.addEventListener("click", (e)=> {
+        
+        cartCount++;                           
+        CountElement.textContent =`Add :${cartCount}`; 
+});
+
+
+
+
+ */
